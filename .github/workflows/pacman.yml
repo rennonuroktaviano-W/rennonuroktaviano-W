@@ -1,0 +1,29 @@
+name: Feed Pac-Man
+
+# Redraws the Pac-Man board in the profile README from the latest contributions.
+on:
+  schedule:
+    - cron: '17 19 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: node .github/scripts/pacman.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          LOGIN: ${{ github.repository_owner }}
+      - name: Save the new board
+        run: |
+          git add assets/pacman-dark.svg assets/pacman-light.svg
+          if git diff --cached --quiet; then echo "No new contributions"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Feed Pac-Man"
+          git push
