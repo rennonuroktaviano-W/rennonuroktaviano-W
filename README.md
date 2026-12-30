@@ -28,7 +28,7 @@
 - **Primary focus:** Next.js and TypeScript on the front end, Laravel APIs behind it, and Flutter for mobile
 - **Engineering standard:** readable code, considered interfaces, and dependable back ends
 - **Currently advancing:** Laravel architecture, REST API security, web performance, and complex Flutter animation
-- 🌐 **Portfolio:** [rennonuroktaviano.vercel.app](https://rennonuroktaviano.vercel.app)
+- 🌐 **Portfolio:** [renno-nur-oktaviano.vercel.app](https://renno-nur-oktaviano.vercel.app)
 - **Working philosophy:** ***`while (!success) tryAgain();`***
 
 <br clear="both"/>
@@ -30054,7 +30054,7 @@ I'm open to collaboration and to good technical conversations.
   <a href="mailto:rennonuroktaviano@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://www.linkedin.com/in/renno-nur-oktaviano-869675380"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
   <a href="https://www.instagram.com/rennuroktav"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="https://rennonuroktaviano.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0b8fb0?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://renno-nur-oktaviano.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0b8fb0?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 </p>
 
 ## 👾 Before You Go
