@@ -1,6 +1,6 @@
 name: Feed Pac-Man
 
-# Redraws the Pac-Man board in the profile README from the latest contributions.
+# Plays a new Pac-Man match for the profile README on the latest contributions.
 on:
   schedule:
     - cron: '17 19 * * *'
@@ -21,7 +21,7 @@ jobs:
           LOGIN: ${{ github.repository_owner }}
       - name: Save the new board
         run: |
-          git add assets/pacman-dark.svg assets/pacman-light.svg
+          git add assets/pacman.svg
           if git diff --cached --quiet; then echo "No new contributions"; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
